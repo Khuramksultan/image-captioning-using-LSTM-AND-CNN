@@ -1,0 +1,23 @@
+# virtual environment (Windows)
+Scripts/
+pyvenv.cfg
+Lib/
+Include/
+
+# python
+__pycache__/
+*.pyc
+
+# ML artifacts
+models/
+*.h5
+*.p
+*.pickle
+*.pt
+*.ckpt
+
+# data
+data/
+
+# misc
+.ipynb_checkpoints/
